@@ -1,0 +1,7 @@
+{
+  "name": "PaperToWorld.Application",
+  "references": [
+    "PaperToWorld.Core"
+  ],
+  "noEngineReferences": true
+}

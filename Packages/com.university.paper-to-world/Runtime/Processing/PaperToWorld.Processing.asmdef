@@ -1,0 +1,8 @@
+{
+  "name": "PaperToWorld.Processing",
+  "references": [
+    "PaperToWorld.Core",
+    "PaperToWorld.Application"
+  ],
+  "noEngineReferences": true
+}

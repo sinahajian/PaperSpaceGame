@@ -1,0 +1,12 @@
+{
+  "name": "SpaceGame.Unity",
+  "rootNamespace": "SpaceGame.Unity",
+  "references": [
+    "SpaceGame.Core",
+    "PaperToWorld.Core",
+    "PaperToWorld.Application",
+    "PaperToWorld.Processing",
+    "PaperToWorld.Unity",
+    "Unity.InputSystem"
+  ]
+}

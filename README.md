@@ -109,12 +109,13 @@ side-by-side panels on wide screens. Saved drawings and the development sample r
 
 Combat fires every 0.16 seconds with faster projectiles, muzzle flashes, light recoil, ship banking,
 and pooled ink particles on hits. Bullet collision checks cover the full path between updates and
-resolve the first enemy along that path. Touch controls keep each finger's initial role (steering or
-firing), filter small stick movements, and keep FIRE inside the screen safe area.
+resolve the first enemy along that path. Touch controls use relative one-finger dragging with automatic fire while held. Lifting stops movement
+and firing; touching again anchors the next drag without teleporting the ship. The HUD shows a dark
+score card and segmented hull health, with a critical warning on the last life.
 
 Play Mode checks: try a sample sheet and your own photo, scroll through several drawings, change a
 role, rotate and remove a drawing, then launch. Check portrait and landscape layouts. Hold Space or
-click to fire, hit enemies, take damage, and restart. On a phone, steer and fire with two fingers and
+click to fire, hit enemies, take damage, and restart. On a phone, drag and fire with one finger and
 check the screen cutout and home indicator margins.
 
 ## Sound credits

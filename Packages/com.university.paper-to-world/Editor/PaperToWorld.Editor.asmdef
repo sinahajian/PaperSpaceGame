@@ -1,0 +1,10 @@
+{
+  "name": "PaperToWorld.Editor",
+  "references": [
+    "PaperToWorld.Core",
+    "PaperToWorld.Processing"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "PaperToWorld.Unity",
+  "references": [
+    "PaperToWorld.Core",
+    "PaperToWorld.Application",
+    "PaperToWorld.Processing"
+  ]
+}

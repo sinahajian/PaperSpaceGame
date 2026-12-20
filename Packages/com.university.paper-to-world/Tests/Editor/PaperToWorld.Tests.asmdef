@@ -1,0 +1,14 @@
+{
+  "name": "PaperToWorld.Tests",
+  "references": [
+    "PaperToWorld.Core",
+    "PaperToWorld.Application",
+    "PaperToWorld.Processing"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

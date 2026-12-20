@@ -1,0 +1,14 @@
+{
+  "name": "com.university.paper-to-world",
+  "version": "0.3.0",
+  "displayName": "PaperToWorld",
+  "description": "Photo scanner: finds the paper in a photo, removes shadows and cuts every drawing out as a transparent image with its real colors. C++ acceleration with matching managed fallbacks.",
+  "unity": "6000.6",
+  "author": {
+    "name": "University Project"
+  },
+  "dependencies": {
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.androidjni": "1.0.0"
+  }
+}

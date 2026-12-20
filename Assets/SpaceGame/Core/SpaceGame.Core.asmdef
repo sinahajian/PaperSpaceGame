@@ -1,0 +1,8 @@
+{
+  "name": "SpaceGame.Core",
+  "rootNamespace": "SpaceGame.Core",
+  "references": [
+    "PaperToWorld.Core"
+  ],
+  "noEngineReferences": true
+}

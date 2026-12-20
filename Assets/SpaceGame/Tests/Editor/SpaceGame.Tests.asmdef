@@ -1,0 +1,16 @@
+{
+  "name": "SpaceGame.Tests",
+  "rootNamespace": "SpaceGame.Tests",
+  "references": [
+    "SpaceGame.Core",
+    "PaperToWorld.Core",
+    "PaperToWorld.Application",
+    "PaperToWorld.Processing"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

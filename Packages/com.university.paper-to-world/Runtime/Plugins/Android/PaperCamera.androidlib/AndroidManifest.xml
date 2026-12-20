@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.university.papercamera">
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <queries><intent><action android:name="android.media.action.IMAGE_CAPTURE" /></intent></queries>
+    <application>
+        <provider android:name="com.university.papertoworld.CameraFileProvider" android:authorities="${applicationId}.paper.camera" android:exported="false" android:grantUriPermissions="true" />
+    </application>
+</manifest>

@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Runs the NUnit tests without opening Unity (macOS, needs the .NET SDK). See README.md, section Tests.
+       It compiles the engine-free code (no UnityEngine) and the test files, and loads the native library
+       from the package, so the native and the managed code paths are both exercised. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Optimize>true</Optimize>
+    <NoWarn>CS1701;CS1702;NU1701;MSB3277</NoWarn>
+    <UnityEditorApp Condition="'$(UnityEditorApp)' == ''">/Applications/Unity/Hub/Editor/6000.6.7f1/Unity.app</UnityEditorApp>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Runner.cs" />
+    <Compile Include="../../Packages/com.university.paper-to-world/Runtime/Core/**/*.cs" />
+    <Compile Include="../../Packages/com.university.paper-to-world/Runtime/Application/**/*.cs" />
+    <Compile Include="../../Packages/com.university.paper-to-world/Runtime/Processing/**/*.cs" />
+    <Compile Include="../../Packages/com.university.paper-to-world/Tests/Editor/**/*.cs" />
+    <Compile Include="../../Assets/SpaceGame/Core/**/*.cs" />
+    <Compile Include="../../Assets/SpaceGame/Tests/Editor/**/*.cs" />
+    <Reference Include="nunit.framework">
+      <HintPath>$(UnityEditorApp)/Contents/Resources/PackageManager/BuiltInPackages/com.unity.ext.nunit/net472/unity-custom/nunit.framework.dll</HintPath>
+    </Reference>
+    <None Include="../../Packages/com.university.paper-to-world/Runtime/Plugins/macOS/libPaperToWorldNative.dylib"
+          Link="libPaperToWorldNative.dylib" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
